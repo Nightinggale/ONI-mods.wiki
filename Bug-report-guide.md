@@ -1,3 +1,6 @@
+If you encounter a bug, create an [issue](https://github.com/Nightinggale/ONI-mods/issues) and add the log and a savegame.
+
+
 Copied from Klei:
 
 ### For Windows
